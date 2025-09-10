@@ -1,0 +1,13 @@
+<!-- Profile Card Template -->
+<div class="profile-card">
+  <div class="profile-image">
+    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Profile Image" />
+  </div>
+  <div class="profile-details">
+    <h2 [attr.data-test-id]="'name'">Name: {{age()}}</h2>
+    <p [attr.data-test-id]="'age'">Age: <span>{{name()}}</span></p>
+    @if(age() > 50){
+      <p>This person is a senior</p>
+    }
+  </div>
+</div>
