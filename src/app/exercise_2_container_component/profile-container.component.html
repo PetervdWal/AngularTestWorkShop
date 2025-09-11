@@ -1,4 +1,3 @@
 @if(profile(); as profile){
-  <app-profile [age]="profile.age" [name]="profile.name"></app-profile>
+  <app-profile [age]="profile.age" [name]="profile.name" (profileClicked)="onProfileClicked($event)"/>
 }
-

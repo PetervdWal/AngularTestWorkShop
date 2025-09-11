@@ -3,6 +3,7 @@ import {ProfileComponent} from './profile.component';
 import {ProfileService} from './profile.service';
 import {ProfileModel} from './profile.model';
 import { toSignal } from "@angular/core/rxjs-interop";
+import { Router } from "@angular/router";
 
 @Component({
   selector: 'app-profile-container',
@@ -13,5 +14,11 @@ import { toSignal } from "@angular/core/rxjs-interop";
 })
 export class ProfileContainerComponent {
   #profileService = inject(ProfileService)
-  profile = toSignal<ProfileModel>(this.#profileService.getProfile())
+  #router = inject(Router);
+
+  profile = toSignal<ProfileModel>(this.#profileService.getProfile());
+
+  onProfileClicked(event: string){
+    this.#router.navigate(['/', event]);
+  };
 }

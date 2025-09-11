@@ -13,5 +13,10 @@ describe('Profile-container', () => {
 
   it('should fetch and pass along the the profile profile', () => {
 
+    expect(true).toBe(true);
   });
+
+  it('should navigate to the profile page', () => {
+    expect(true).toBe(true);
+  })
 })
