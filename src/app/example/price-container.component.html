@@ -1,0 +1,11 @@
+<div class="price-container">
+  @for(card of priceCards(); track card.category){
+    <app-price-card
+      [category]="card.category"
+      [pricePerMonth]="card.pricePerMonth"
+      [description]="card.description"
+      (signupClicked)="onSignup(card.category)"
+    ></app-price-card>
+  }
+</div>
+

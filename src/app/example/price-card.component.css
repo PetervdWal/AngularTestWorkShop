@@ -1,0 +1,46 @@
+.price-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  padding: 24px;
+  margin: 16px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+.price-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+.card-header {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #2d3a4a;
+}
+.card-price {
+  font-size: 1.2rem;
+  color: #1976d2;
+  margin-bottom: 8px;
+}
+.card-description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 16px;
+  text-align: center;
+}
+.signup-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.signup-btn:hover {
+  background: #1565c0;
+}
+
