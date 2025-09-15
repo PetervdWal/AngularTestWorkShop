@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { Observable, of } from 'rxjs';
+import {PriceCard} from './price-form/price-form.service';
 
 export interface PriceCardModel {
   category: string;
@@ -27,6 +28,15 @@ export class PriceService {
         description: 'Full suite for businesses and teams.'
       }
     ]);
+  }
+
+  getPrice(id: string): Observable<PriceCardModel> {
+    const mockPriceCard: PriceCardModel = {
+      category: 'Premium',
+      pricePerMonth: 29.99,
+      description: 'Best for professionals.'
+    };
+    return of(mockPriceCard)
   }
 }
 
